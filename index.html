@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COSUP — Community Oriented Substance Use Programme</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== VIEW TOGGLE ===== -->
+  <div class="view-toggle">
+    <button class="toggle-btn active" onclick="showView('website')">🌐 Website</button>
+    <button class="toggle-btn" onclick="showView('app')">📱 Mobile App</button>
+  </div>
+
+
+  <!-- ============================================================
+       WEBSITE VIEW
+       ============================================================ -->
+  <div id="view-website" class="view active">
+
+    <!-- NAV -->
+    <nav class="web-nav">
+      <div class="logo">CO<span>.</span>SUP</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Our Services</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Impact</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="nav-cta">Get Help Now</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="web-hero">
+      <div class="hero-content fade-up">
+        <div class="hero-label">Tshwane, South Africa</div>
+        <h1 class="hero-title">
+          Recovery is a<br />
+          <span class="highlight">community</span><br />
+          journey.
+        </h1>
+        <p class="hero-desc">
+          COSUP provides free, compassionate harm reduction services to people who use drugs in Tshwane.
+          We combine healthcare, human rights and community support — because everyone deserves a path forward.
+        </p>
+        <div class="hero-btns">
+          <a href="#" class="btn-primary">Find Help Near You</a>
+          <a href="#" class="btn-outline">Learn About Us</a>
+        </div>
+      </div>
+
+      <div class="hero-image fade-up-2">
+        <div class="floating-badge badge-1">
+          <div class="badge-dot"></div>
+          Services available now
+        </div>
+        <div class="hero-card-main">
+          <div class="card-tag">Est. 2015 · Tshwane</div>
+          <h3>Community Oriented Substance Use Programme</h3>
+          <p>A collaboration between the City of Tshwane and the University of Pretoria — pioneering harm reduction in South Africa.</p>
+          <div class="stat-row">
+            <div class="stat"><div class="num">10+</div><div class="lbl">Years serving</div></div>
+            <div class="stat"><div class="num">5K+</div><div class="lbl">Lives reached</div></div>
+            <div class="stat"><div class="num">Free</div><div class="lbl">All services</div></div>
+          </div>
+        </div>
+        <div class="floating-badge badge-2">
+          🏆 Nationally recognised programme
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+      <div><div class="s-num">10+</div><div class="s-lbl">Years of Operation</div></div>
+      <div><div class="s-num">5,000+</div><div class="s-lbl">People Supported</div></div>
+      <div><div class="s-num">100%</div><div class="s-lbl">Free Services</div></div>
+      <div><div class="s-num">2</div><div class="s-lbl">Institutional Partners</div></div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section">
+      <div class="section-label">What We Offer</div>
+      <div class="section-title">Comprehensive care for every step of your journey</div>
+      <div class="services-grid fade-up">
+        <div class="service-card">
+          <div class="service-icon">💊</div>
+          <h3>Opioid Agonist Therapy</h3>
+          <p>Evidence-based medication-assisted treatment to help reduce dependence and support long-term recovery in a safe, non-judgemental environment.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🩺</div>
+          <h3>Needle &amp; Syringe Programme</h3>
+          <p>Free, sterile equipment to reduce the risk of HIV, Hepatitis C and other blood-borne infections for people who inject drugs.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🤝</div>
+          <h3>Psychosocial Support</h3>
+          <p>Counselling, peer support groups and mental health services to address the emotional and social aspects of substance use.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎓</div>
+          <h3>Vocational Training</h3>
+          <p>Skills development and employment support to help clients rebuild their lives and contribute meaningfully to their communities.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔬</div>
+          <h3>HIV &amp; HCV Prevention</h3>
+          <p>Testing, treatment linkage and education programmes to prevent and manage HIV and Hepatitis C among people who use drugs.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏘️</div>
+          <h3>Community Integration</h3>
+          <p>Peer-led initiatives that embed services within existing public health infrastructure, reducing stigma and increasing access.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section">
+      <div>
+        <div class="section-label">Our Story</div>
+        <div class="section-title">A decade of compassionate, evidence-based care</div>
+        <p class="about-text">COSUP was established in response to the growing limitations of abstinence-based and punitive responses to substance use in Tshwane. We believe that people who use drugs deserve dignified, rights-based healthcare.</p>
+        <p class="about-text">Through a partnership between the City of Tshwane and the University of Pretoria's Department of Family Medicine, COSUP has become a nationally and internationally recognised model for domestic harm reduction funding.</p>
+        <a href="#" class="btn-primary" style="margin-top:8px;">Read Our Full Story</a>
+      </div>
+      <div class="about-right">
+        <div class="about-card">
+          <div class="about-card-icon">🏛️</div>
+          <div>
+            <h4>City of Tshwane Partnership</h4>
+            <p>Domestically funded through the City of Tshwane, ensuring sustainable, locally-driven harm reduction services.</p>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">🔬</div>
+          <div>
+            <h4>University of Pretoria</h4>
+            <p>Academic partnership with the Department of Family Medicine ensures research-driven, evidence-based programme improvement.</p>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">🌍</div>
+          <div>
+            <h4>International Recognition</h4>
+            <p>Recognised as a model programme for other cities and countries seeking to implement effective harm reduction approaches.</p>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">👥</div>
+          <div>
+            <h4>Peer-Led Approach</h4>
+            <p>People with lived experience are central to service delivery, creating trust and authenticity in every interaction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GET HELP -->
+    <section class="help-section">
+      <div class="help-inner">
+        <div class="section-label">Need Support?</div>
+        <div class="section-title">We're here for you — no judgement, no barriers</div>
+        <p>All COSUP services are free of charge. You do not need a referral. Just reach out.</p>
+        <div class="help-cards">
+          <div class="help-card">
+            <div class="icon">📍</div>
+            <h4>Find a Clinic</h4>
+            <p>Locate your nearest COSUP service point across Tshwane.</p>
+          </div>
+          <div class="help-card">
+            <div class="icon">📞</div>
+            <h4>Call or WhatsApp</h4>
+            <p>Speak to a trained peer counsellor any day of the week.</p>
+          </div>
+          <div class="help-card">
+            <div class="icon">📝</div>
+            <h4>Self-Referral</h4>
+            <p>Fill in a short form online and a COSUP team member will contact you.</p>
+          </div>
+        </div>
+        <div class="emergency-box">
+          <div class="em-text">
+            <h4>Crisis Support Line</h4>
+            <p>Available 7 days a week · Confidential · Free</p>
+          </div>
+          <div class="em-num">012 XXX XXXX</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="web-footer">
+      <div class="footer-top">
+        <div>
+          <div class="footer-logo">CO<span>.</span>SUP</div>
+          <p class="footer-desc">Community Oriented Substance Use Programme. Serving Tshwane since 2015. A partnership between the City of Tshwane and the University of Pretoria.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#">Opioid Agonist Therapy</a></li>
+            <li><a href="#">Needle &amp; Syringe</a></li>
+            <li><a href="#">Psychosocial Support</a></li>
+            <li><a href="#">Vocational Training</a></li>
+            <li><a href="#">HIV &amp; HCV Prevention</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Organisation</h5>
+          <ul>
+            <li><a href="#">About COSUP</a></li>
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">Research &amp; Reports</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">News</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="#">Find a Clinic</a></li>
+            <li><a href="#">Get Help Now</a></li>
+            <li><a href="#">Volunteer</a></li>
+            <li><a href="#">Donate</a></li>
+            <li><a href="#">Media Enquiries</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 COSUP — Community Oriented Substance Use Programme, Tshwane</span>
+        <span>Prototype by the 5 Watermelons · XISD5319</span>
+      </div>
+    </footer>
+
+  </div><!-- end #view-website -->
+
+
+  <!-- ============================================================
+       MOBILE APP VIEW
+       ============================================================ -->
+  <div id="view-app" class="view">
+    <div class="app-view">
+
+      <div class="app-context fade-up">
+        <h2>COSUP Mobile App</h2>
+        <p>Tap between screens to explore the app prototype. Designed for people seeking help and COSUP community members.</p>
+      </div>
+
+      <div class="phones-container">
+
+        <!-- PHONE 1: HOME SCREEN -->
+        <div class="phone-wrapper fade-up">
+          <div class="phone-label">🏠 Home Screen</div>
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-screen">
+                <div class="app-header">
+                  <div class="app-header-top">
+                    <div class="app-logo">CO<span>.</span>SUP</div>
+                    <div class="app-menu-btn">☰</div>
+                  </div>
+                  <div class="app-greeting">Welcome back</div>
+                  <h2>How can we help you today?</h2>
+                </div>
+                <div class="app-body">
+                  <div class="app-emergency">
+                    <div class="em-icon">🆘</div>
+                    <div>
+                      <h4>Crisis Support — Available Now</h4>
+                      <p>Tap to call our support line immediately</p>
+                    </div>
+                  </div>
+
+                  <div class="app-section-title">Our Services</div>
+                  <div class="app-services-grid">
+                    <div class="app-service-card"><div class="a-icon">💊</div><h5>Opioid Therapy</h5></div>
+                    <div class="app-service-card"><div class="a-icon">🩺</div><h5>Needle &amp; Syringe</h5></div>
+                    <div class="app-service-card"><div class="a-icon">🤝</div><h5>Psychosocial</h5></div>
+                    <div class="app-service-card"><div class="a-icon">🎓</div><h5>Vocational Training</h5></div>
+                  </div>
+
+                  <div class="app-impact-card">
+                    <h4>COSUP's Impact</h4>
+                    <div class="impact-stats">
+                      <div><div class="i-num">10+</div><div class="i-lbl">Years active</div></div>
+                      <div><div class="i-num">5K+</div><div class="i-lbl">People reached</div></div>
+                      <div><div class="i-num">Free</div><div class="i-lbl">All services</div></div>
+                    </div>
+                  </div>
+
+                  <div class="app-section-title">Latest News</div>
+                  <div class="app-news-item">
+                    <div class="news-dot"></div>
+                    <div>
+                      <h5>New clinic open in Mamelodi</h5>
+                      <p>Expanding access across Tshwane</p>
+                    </div>
+                  </div>
+                  <div class="app-news-item">
+                    <div class="news-dot"></div>
+                    <div>
+                      <h5>Peer support group — Thursdays</h5>
+                      <p>Community sessions now weekly</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="app-bottom-nav">
+                  <div class="nav-tab active-tab"><div class="t-icon">🏠</div>Home</div>
+                  <div class="nav-tab"><div class="t-icon">📍</div>Find Help</div>
+                  <div class="nav-tab"><div class="t-icon">📋</div>Services</div>
+                  <div class="nav-tab"><div class="t-icon">👤</div>Profile</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proto-label">Home screen — services overview &amp; crisis button</div>
+        </div>
+
+        <!-- PHONE 2: FIND HELP SCREEN -->
+        <div class="phone-wrapper fade-up-2">
+          <div class="phone-label">📍 Find Help Screen</div>
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-screen find-screen">
+                <div class="app-header">
+                  <div class="app-header-top">
+                    <div class="app-logo">CO<span>.</span>SUP</div>
+                    <div style="font-size:18px; color:white;">🔔</div>
+                  </div>
+                  <h2 style="color:white; font-family:'Playfair Display',serif; font-size:20px; margin-bottom:12px;">Find Help Near You</h2>
+                  <div class="search-bar">
+                    <span>🔍</span>
+                    <p>Search by area or service...</p>
+                  </div>
+                </div>
+                <div class="app-body">
+                  <div class="map-placeholder">
+                    <div class="map-pin">📍</div>
+                  </div>
+
+                  <div class="app-section-title">Nearest Clinics</div>
+
+                  <div class="location-card">
+                    <div class="loc-top">
+                      <h5>COSUP Main Centre</h5>
+                      <span class="dist">1.2 km</span>
+                    </div>
+                    <p>Pretoria CBD · Mon–Fri 8am–4pm</p>
+                    <div class="tags">
+                      <span class="tag">OAT</span>
+                      <span class="tag">NSP</span>
+                      <span class="tag">Counselling</span>
+                    </div>
+                  </div>
+
+                  <div class="location-card">
+                    <div class="loc-top">
+                      <h5>Soshanguve Outreach Point</h5>
+                      <span class="dist">4.8 km</span>
+                    </div>
+                    <p>Soshanguve · Tues &amp; Thurs 9am–2pm</p>
+                    <div class="tags">
+                      <span class="tag">NSP</span>
+                      <span class="tag">Peer Support</span>
+                    </div>
+                  </div>
+
+                  <div class="location-card">
+                    <div class="loc-top">
+                      <h5>Mamelodi Community Clinic</h5>
+                      <span class="dist">7.3 km</span>
+                    </div>
+                    <p>Mamelodi East · Mon, Wed, Fri</p>
+                    <div class="tags">
+                      <span class="tag">OAT</span>
+                      <span class="tag">HIV Testing</span>
+                      <span class="tag">HCV</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="app-bottom-nav">
+                  <div class="nav-tab"><div class="t-icon">🏠</div>Home</div>
+                  <div class="nav-tab active-tab"><div class="t-icon">📍</div>Find Help</div>
+                  <div class="nav-tab"><div class="t-icon">📋</div>Services</div>
+                  <div class="nav-tab"><div class="t-icon">👤</div>Profile</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proto-label">Find Help — <strong>map + nearest clinics</strong> with services listed</div>
+        </div>
+
+      </div><!-- end phones-container -->
+    </div>
+  </div><!-- end #view-app -->
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
