@@ -5,22 +5,49 @@
 
 /**
  * showView — toggles between Website and Mobile App views
- * @param {string} view - either 'website' or 'app'
  */
-function showView(view) {
-  // Hide all views
+function showView(view, event) {
   document.querySelectorAll('.view').forEach(function(v) {
     v.classList.remove('active');
   });
-
-  // Deactivate all toggle buttons
   document.querySelectorAll('.toggle-btn').forEach(function(b) {
     b.classList.remove('active');
   });
-
-  // Show the selected view
   document.getElementById('view-' + view).classList.add('active');
-
-  // Activate the clicked button
-  event.target.classList.add('active');
+  if (event && event.target) {
+    event.target.classList.add('active');
+  }
 }
+
+/**
+ * toggleDark — switches between light and dark mode
+ */
+function toggleDark() {
+  const html = document.documentElement;
+  const btn = document.getElementById('darkBtn');
+  const isDark = html.getAttribute('data-theme') === 'dark';
+
+  if (isDark) {
+    html.setAttribute('data-theme', 'light');
+    btn.textContent = '🌙';
+    btn.title = 'Switch to Dark Mode';
+    localStorage.setItem('cosup-theme', 'light');
+  } else {
+    html.setAttribute('data-theme', 'dark');
+    btn.textContent = '☀️';
+    btn.title = 'Switch to Light Mode';
+    localStorage.setItem('cosup-theme', 'dark');
+  }
+}
+
+/**
+ * On page load — restore saved theme preference
+ */
+(function() {
+  const saved = localStorage.getItem('cosup-theme');
+  const btn = document.getElementById('darkBtn');
+  if (saved === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    if (btn) { btn.textContent = '☀️'; btn.title = 'Switch to Light Mode'; }
+  }
+})();

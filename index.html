@@ -4,35 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>COSUP — Community Oriented Substance Use Programme</title>
-
-  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-
-  <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- ===== VIEW TOGGLE ===== -->
+  <!-- ===== VIEW TOGGLE + DARK MODE ===== -->
   <div class="view-toggle">
-    <button class="toggle-btn active" onclick="showView('website')">🌐 Website</button>
-    <button class="toggle-btn" onclick="showView('app')">📱 Mobile App</button>
+    <button class="toggle-btn active" onclick="showView('website', event)">🌐 Website</button>
+    <button class="toggle-btn" onclick="showView('app', event)">📱 Mobile App</button>
+    <button class="dark-toggle" id="darkBtn" onclick="toggleDark()">🌙</button>
   </div>
-
 
   <!-- ============================================================
        WEBSITE VIEW
        ============================================================ -->
   <div id="view-website" class="view active">
 
-    <!-- NAV -->
     <nav class="web-nav">
       <div class="logo">CO<span>.</span>SUP</div>
       <ul class="nav-links">
         <li><a href="#">Home</a></li>
         <li><a href="#">Our Services</a></li>
+        <li><a href="#">Find a Site</a></li>
         <li><a href="#">About Us</a></li>
-        <li><a href="#">Impact</a></li>
         <li><a href="#">Contact</a></li>
         <li><a href="#" class="nav-cta">Get Help Now</a></li>
       </ul>
@@ -56,7 +51,6 @@
           <a href="#" class="btn-outline">Learn About Us</a>
         </div>
       </div>
-
       <div class="hero-image fade-up-2">
         <div class="floating-badge badge-1">
           <div class="badge-dot"></div>
@@ -72,17 +66,16 @@
             <div class="stat"><div class="num">Free</div><div class="lbl">All services</div></div>
           </div>
         </div>
-        <div class="floating-badge badge-2">
-          🏆 Nationally recognised programme
-        </div>
+        <div class="floating-badge badge-2">🏆 Nationally recognised programme</div>
       </div>
     </section>
 
-    <!-- STATS BAR -->
+    <!-- STATS BAR — 16 sites -->
     <div class="stats-bar">
       <div><div class="s-num">10+</div><div class="s-lbl">Years of Operation</div></div>
       <div><div class="s-num">5,000+</div><div class="s-lbl">People Supported</div></div>
       <div><div class="s-num">100%</div><div class="s-lbl">Free Services</div></div>
+      <div><div class="s-num">16</div><div class="s-lbl">Active Sites</div></div>
       <div><div class="s-num">2</div><div class="s-lbl">Institutional Partners</div></div>
     </div>
 
@@ -108,7 +101,7 @@
         </div>
         <div class="service-card">
           <div class="service-icon">🎓</div>
-          <h3>Vocational Training</h3>
+          <h3>Skills Development &amp; Vocational Training</h3>
           <p>Skills development and employment support to help clients rebuild their lives and contribute meaningfully to their communities.</p>
         </div>
         <div class="service-card">
@@ -124,6 +117,169 @@
       </div>
     </section>
 
+    <!-- ===== ALL 16 SITES MAP SECTION ===== -->
+    <section class="sites-section">
+      <div class="section-label">Our Locations</div>
+      <div class="section-title">16 Sites Across Tshwane</div>
+      <p class="sites-intro">COSUP operates across 16 community sites throughout Tshwane. All services are free. No referral needed. Walk in during operating hours.</p>
+
+      <!-- VISUAL MAP PLACEHOLDER -->
+      <div class="map-visual">
+        <div class="map-header">
+          <span class="map-title">📍 COSUP Sites — Tshwane Metropolitan Area</span>
+          <span class="map-badge">16 Active Sites</span>
+        </div>
+        <div class="map-body">
+          <!-- Tshwane area visual map with site pins -->
+          <div class="tshwane-map">
+            <div class="map-area-label">TSHWANE METROPOLITAN AREA</div>
+
+            <!-- Site pins positioned roughly geographically -->
+            <div class="map-pin-item" style="top:18%; left:62%;" title="Bronkhorstspruit"><div class="pin">📍</div><div class="pin-label">Bronkhorstspruit</div></div>
+            <div class="map-pin-item" style="top:8%; left:38%;" title="Hammanskraal"><div class="pin">📍</div><div class="pin-label">Hammanskraal</div></div>
+            <div class="map-pin-item" style="top:42%; left:44%;" title="Sediba Hope — Bosman St"><div class="pin active-pin">📍</div><div class="pin-label">Sediba Hope<br/>Bosman St</div></div>
+            <div class="map-pin-item" style="top:44%; left:38%;" title="Daspoort Poli Clinic"><div class="pin">📍</div><div class="pin-label">Daspoort</div></div>
+            <div class="map-pin-item" style="top:52%; left:30%;" title="Attridgeville"><div class="pin">📍</div><div class="pin-label">Attridgeville</div></div>
+            <div class="map-pin-item" style="top:50%; left:22%;" title="Laudium"><div class="pin">📍</div><div class="pin-label">Laudium</div></div>
+            <div class="map-pin-item" style="top:65%; left:28%;" title="Olievenhoutbosch"><div class="pin">📍</div><div class="pin-label">Olievenhoutbosch</div></div>
+            <div class="map-pin-item" style="top:14%; left:28%;" title="Winterveldt"><div class="pin">📍</div><div class="pin-label">Winterveldt</div></div>
+            <div class="map-pin-item" style="top:38%; left:62%;" title="Mamelodi Lusaka"><div class="pin">📍</div><div class="pin-label">Mamelodi<br/>Lusaka</div></div>
+            <div class="map-pin-item" style="top:44%; left:66%;" title="Mamelodi Ikageng"><div class="pin">📍</div><div class="pin-label">Mamelodi<br/>Ikageng</div></div>
+            <div class="map-pin-item" style="top:50%; left:70%;" title="Mamelodi Regional Hospital"><div class="pin">📍</div><div class="pin-label">Mamelodi<br/>Regional</div></div>
+            <div class="map-pin-item" style="top:46%; left:54%;" title="Eersterust"><div class="pin">📍</div><div class="pin-label">Eersterust</div></div>
+            <div class="map-pin-item" style="top:22%; left:42%;" title="Soshanguve Block V"><div class="pin">📍</div><div class="pin-label">Soshanguve<br/>Block V</div></div>
+            <div class="map-pin-item" style="top:28%; left:36%;" title="Soshanguve Block K"><div class="pin">📍</div><div class="pin-label">Soshanguve<br/>Block K</div></div>
+            <div class="map-pin-item" style="top:20%; left:30%;" title="Soshanguve M17"><div class="pin">📍</div><div class="pin-label">Soshanguve<br/>M17</div></div>
+            <div class="map-pin-item" style="top:32%; left:22%;" title="Garankuwa"><div class="pin">📍</div><div class="pin-label">Garankuwa</div></div>
+
+            <div class="map-legend">
+              <span class="legend-dot"></span> COSUP Site &nbsp;&nbsp;
+              <span class="legend-dot active-dot"></span> Main Centre
+            </div>
+          </div>
+        </div>
+        <div class="map-footer-note">⚠️ Map is illustrative — real interactive map will be integrated in the full development phase (Google Maps API)</div>
+      </div>
+
+      <!-- SITE CARDS GRID -->
+      <div class="sites-grid">
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">01</div><h4>COSUP Bronkhorstspruit</h4></div>
+          <p class="site-addr">📍 Zithobeni Clinic, Bronkhorstspruit</p>
+          <p class="site-hours">🕐 Tue &amp; Thur · 09:30–14:00</p>
+          <a href="tel:0765601389" class="site-phone">📞 076 560 1389</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">02</div><h4>COSUP Hammanskraal</h4></div>
+          <p class="site-addr">📍 Mandisa Shiceka Clinic, Old Warmbaths Road</p>
+          <p class="site-hours">🕐 Mon &amp; Fri · 08:00–16:00</p>
+          <a href="tel:0663008338" class="site-phone">📞 066 300 8338</a>
+        </div>
+
+        <div class="site-card site-card-main">
+          <div class="site-header"><div class="site-num main-num">03</div><h4>COSUP Sediba Hope Building</h4></div>
+          <p class="site-addr">📍 173 Bosman Street, Pretoria</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0828584304" class="site-phone">📞 082 858 4304</a>
+          <span class="site-badge">Main Centre</span>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">04</div><h4>COSUP Daspoort Poli Clinic</h4></div>
+          <p class="site-addr">📍 Cnr Market and Camp Street, Pretoria West</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0828570922" class="site-phone">📞 082 857 0922</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">05</div><h4>COSUP Attridgeville Clinic</h4></div>
+          <p class="site-addr">📍 1A Mareka Street, Attridgeville</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0828582450" class="site-phone">📞 082 858 2450</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">06</div><h4>COSUP Laudium Community</h4></div>
+          <p class="site-addr">📍 405 Bengal Street, Laudium</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0817252462" class="site-phone">📞 081 725 2462</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">07</div><h4>COSUP Olievenhoutbosch</h4></div>
+          <p class="site-addr">📍 Cnr Imbovane and Imbongolo Street</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0664725740" class="site-phone">📞 066 472 574...</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">08</div><h4>COSUP Winterveldt</h4></div>
+          <p class="site-addr">📍 1/4 Cemetery Road, Slovo Gardens</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0715735883" class="site-phone">📞 071 573 5883</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">09</div><h4>COSUP Mamelodi Lusaka</h4></div>
+          <p class="site-addr">📍 Cnr Millenyane and Ratshwene Street</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0828582553" class="site-phone">📞 082 858 2553 / 072 592 6754</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">10</div><h4>COSUP Mamelodi Ikageng</h4></div>
+          <p class="site-addr">📍 21882 Molokoloko Circle, Mamelodi (The Holy Bible Church)</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0765601389" class="site-phone">📞 076 560 1389</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">11</div><h4>COSUP Mamelodi Regional Hospital</h4></div>
+          <p class="site-addr">📍 Cnr Serapeng and Tsarnaya Road, Mamelodi</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0664725580" class="site-phone">📞 066 472 5580</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">12</div><h4>COSUP Eersterust Community Health Centre</h4></div>
+          <p class="site-addr">📍 Cnr PS Fourie Drive and Hans Coverdale Road</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0829416038" class="site-phone">📞 082 941 6038</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">13</div><h4>COSUP Soshanguve Block V</h4></div>
+          <p class="site-addr">📍 Elim Tabernacle Church, Inkanyezi Street</p>
+          <p class="site-hours">🕐 Mon–Thur · 08:00–16:00</p>
+          <a href="tel:0663008338" class="site-phone">📞 066 300 8338</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">14</div><h4>COSUP Soshanguve Block K POPUP</h4></div>
+          <p class="site-addr">📍 Cnr Aubrey Matlala and Tlou Street</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0765876770" class="site-phone">📞 076 587 6770</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">15</div><h4>COSUP Soshanguve M17</h4></div>
+          <p class="site-addr">📍 Dream Team Foundation, M17 Road, Soshanguve South</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0828582563" class="site-phone">📞 082 858 2563</a>
+        </div>
+
+        <div class="site-card">
+          <div class="site-header"><div class="site-num">16</div><h4>COSUP Garankuwa</h4></div>
+          <p class="site-addr">📍 Reatlegile Centre, Stand 05030</p>
+          <p class="site-hours">🕐 Mon–Fri · 08:00–16:00</p>
+          <a href="tel:0793214152" class="site-phone">📞 079 321 4152</a>
+        </div>
+
+      </div>
+    </section>
+
     <!-- ABOUT -->
     <section class="about-section">
       <div>
@@ -134,34 +290,10 @@
         <a href="#" class="btn-primary" style="margin-top:8px;">Read Our Full Story</a>
       </div>
       <div class="about-right">
-        <div class="about-card">
-          <div class="about-card-icon">🏛️</div>
-          <div>
-            <h4>City of Tshwane Partnership</h4>
-            <p>Domestically funded through the City of Tshwane, ensuring sustainable, locally-driven harm reduction services.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-icon">🔬</div>
-          <div>
-            <h4>University of Pretoria</h4>
-            <p>Academic partnership with the Department of Family Medicine ensures research-driven, evidence-based programme improvement.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-icon">🌍</div>
-          <div>
-            <h4>International Recognition</h4>
-            <p>Recognised as a model programme for other cities and countries seeking to implement effective harm reduction approaches.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-icon">👥</div>
-          <div>
-            <h4>Peer-Led Approach</h4>
-            <p>People with lived experience are central to service delivery, creating trust and authenticity in every interaction.</p>
-          </div>
-        </div>
+        <div class="about-card"><div class="about-card-icon">🏛️</div><div><h4>City of Tshwane Partnership</h4><p>Domestically funded through the City of Tshwane, ensuring sustainable, locally-driven harm reduction services.</p></div></div>
+        <div class="about-card"><div class="about-card-icon">🔬</div><div><h4>University of Pretoria</h4><p>Academic partnership with the Department of Family Medicine ensures research-driven, evidence-based programme improvement.</p></div></div>
+        <div class="about-card"><div class="about-card-icon">🌍</div><div><h4>International Recognition</h4><p>Recognised as a model programme for other cities and countries seeking to implement effective harm reduction approaches.</p></div></div>
+        <div class="about-card"><div class="about-card-icon">👥</div><div><h4>Peer-Led Approach</h4><p>People with lived experience are central to service delivery, creating trust and authenticity in every interaction.</p></div></div>
       </div>
     </section>
 
@@ -172,28 +304,17 @@
         <div class="section-title">We're here for you — no judgement, no barriers</div>
         <p>All COSUP services are free of charge. You do not need a referral. Just reach out.</p>
         <div class="help-cards">
-          <div class="help-card">
-            <div class="icon">📍</div>
-            <h4>Find a Clinic</h4>
-            <p>Locate your nearest COSUP service point across Tshwane.</p>
-          </div>
-          <div class="help-card">
-            <div class="icon">📞</div>
-            <h4>Call or WhatsApp</h4>
-            <p>Speak to a trained peer counsellor any day of the week.</p>
-          </div>
-          <div class="help-card">
-            <div class="icon">📝</div>
-            <h4>Self-Referral</h4>
-            <p>Fill in a short form online and a COSUP team member will contact you.</p>
-          </div>
+          <div class="help-card"><div class="icon">📍</div><h4>Find a Clinic</h4><p>16 sites across Tshwane — find the one nearest to you.</p></div>
+          <div class="help-card"><div class="icon">📞</div><h4>Call or WhatsApp</h4><p>Speak to a trained peer counsellor any day of the week.</p></div>
+          <div class="help-card"><div class="icon">📝</div><h4>Self-Referral</h4><p>Fill in a short form online and a COSUP team member will contact you.</p></div>
         </div>
         <div class="emergency-box">
           <div class="em-text">
-            <h4>Crisis Support Line</h4>
+            <h4>🆘 Hopeline</h4>
             <p>Available 7 days a week · Confidential · Free</p>
+            <div class="em-email">📧 up.ac.za/up-copc-research-unit</div>
           </div>
-          <div class="em-num">012 XXX XXXX</div>
+          <div class="em-num">0800 611 197</div>
         </div>
       </div>
     </section>
@@ -203,7 +324,7 @@
       <div class="footer-top">
         <div>
           <div class="footer-logo">CO<span>.</span>SUP</div>
-          <p class="footer-desc">Community Oriented Substance Use Programme. Serving Tshwane since 2015. A partnership between the City of Tshwane and the University of Pretoria.</p>
+          <p class="footer-desc">Community Oriented Substance Use Programme. Serving Tshwane since 2015 across 16 sites. A partnership between the City of Tshwane and the University of Pretoria.</p>
         </div>
         <div class="footer-col">
           <h5>Services</h5>
@@ -211,7 +332,7 @@
             <li><a href="#">Opioid Agonist Therapy</a></li>
             <li><a href="#">Needle &amp; Syringe</a></li>
             <li><a href="#">Psychosocial Support</a></li>
-            <li><a href="#">Vocational Training</a></li>
+            <li><a href="#">Skills Development</a></li>
             <li><a href="#">HIV &amp; HCV Prevention</a></li>
           </ul>
         </div>
@@ -228,16 +349,16 @@
         <div class="footer-col">
           <h5>Contact</h5>
           <ul>
-            <li><a href="#">Find a Clinic</a></li>
+            <li><a href="#">Find a Clinic (16 Sites)</a></li>
             <li><a href="#">Get Help Now</a></li>
-            <li><a href="#">Volunteer</a></li>
+            <li><a href="#">Hopeline: 0800 611 197</a></li>
             <li><a href="#">Donate</a></li>
             <li><a href="#">Media Enquiries</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2025 COSUP — Community Oriented Substance Use Programme, Tshwane</span>
+        <span>© 2026 COSUP — Community Oriented Substance Use Programme, Tshwane</span>
         <span>Prototype by the 5 Watermelons · XISD5319</span>
       </div>
     </footer>
@@ -250,12 +371,10 @@
        ============================================================ -->
   <div id="view-app" class="view">
     <div class="app-view">
-
       <div class="app-context fade-up">
         <h2>COSUP Mobile App</h2>
-        <p>Tap between screens to explore the app prototype. Designed for people seeking help and COSUP community members.</p>
+        <p>Tap between screens to explore the app prototype. Designed for people seeking help across all 16 COSUP sites in Tshwane.</p>
       </div>
-
       <div class="phones-container">
 
         <!-- PHONE 1: HOME SCREEN -->
@@ -277,42 +396,33 @@
                   <div class="app-emergency">
                     <div class="em-icon">🆘</div>
                     <div>
-                      <h4>Crisis Support — Available Now</h4>
+                      <h4>Hopeline — 0800 611 197</h4>
                       <p>Tap to call our support line immediately</p>
                     </div>
                   </div>
-
                   <div class="app-section-title">Our Services</div>
                   <div class="app-services-grid">
                     <div class="app-service-card"><div class="a-icon">💊</div><h5>Opioid Therapy</h5></div>
                     <div class="app-service-card"><div class="a-icon">🩺</div><h5>Needle &amp; Syringe</h5></div>
                     <div class="app-service-card"><div class="a-icon">🤝</div><h5>Psychosocial</h5></div>
-                    <div class="app-service-card"><div class="a-icon">🎓</div><h5>Vocational Training</h5></div>
+                    <div class="app-service-card"><div class="a-icon">🎓</div><h5>Skills Development</h5></div>
                   </div>
-
                   <div class="app-impact-card">
                     <h4>COSUP's Impact</h4>
                     <div class="impact-stats">
                       <div><div class="i-num">10+</div><div class="i-lbl">Years active</div></div>
                       <div><div class="i-num">5K+</div><div class="i-lbl">People reached</div></div>
-                      <div><div class="i-num">Free</div><div class="i-lbl">All services</div></div>
+                      <div><div class="i-num">16</div><div class="i-lbl">Active sites</div></div>
                     </div>
                   </div>
-
                   <div class="app-section-title">Latest News</div>
                   <div class="app-news-item">
                     <div class="news-dot"></div>
-                    <div>
-                      <h5>New clinic open in Mamelodi</h5>
-                      <p>Expanding access across Tshwane</p>
-                    </div>
+                    <div><h5>16 sites now active across Tshwane</h5><p>Full coverage from Bronkhorstspruit to Garankuwa</p></div>
                   </div>
                   <div class="app-news-item">
                     <div class="news-dot"></div>
-                    <div>
-                      <h5>Peer support group — Thursdays</h5>
-                      <p>Community sessions now weekly</p>
-                    </div>
+                    <div><h5>Peer support group — Thursdays</h5><p>Community sessions now weekly</p></div>
                   </div>
                 </div>
                 <div class="app-bottom-nav">
@@ -324,12 +434,12 @@
               </div>
             </div>
           </div>
-          <div class="proto-label">Home screen — services overview &amp; crisis button</div>
+          <div class="proto-label">Home screen — services overview &amp; <strong>Hopeline</strong> button</div>
         </div>
 
-        <!-- PHONE 2: FIND HELP SCREEN -->
+        <!-- PHONE 2: FIND HELP — ALL 16 SITES -->
         <div class="phone-wrapper fade-up-2">
-          <div class="phone-label">📍 Find Help Screen</div>
+          <div class="phone-label">📍 Find Help — 16 Sites</div>
           <div class="phone-frame">
             <div class="phone-notch"></div>
             <div class="phone-screen">
@@ -339,56 +449,66 @@
                     <div class="app-logo">CO<span>.</span>SUP</div>
                     <div style="font-size:18px; color:white;">🔔</div>
                   </div>
-                  <h2 style="color:white; font-family:'Playfair Display',serif; font-size:20px; margin-bottom:12px;">Find Help Near You</h2>
+                  <h2 style="color:white; font-family:'Playfair Display',serif; font-size:18px; margin-bottom:10px;">Find Help Near You</h2>
                   <div class="search-bar">
                     <span>🔍</span>
-                    <p>Search by area or service...</p>
+                    <p>Search area or service...</p>
                   </div>
                 </div>
                 <div class="app-body">
-                  <div class="map-placeholder">
-                    <div class="map-pin">📍</div>
+
+                  <!-- APP MAP VISUAL -->
+                  <div class="app-map-visual">
+                    <div class="app-map-pins">
+                      <div class="app-pin" style="top:20%;left:60%;">📍</div>
+                      <div class="app-pin" style="top:10%;left:38%;">📍</div>
+                      <div class="app-pin" style="top:42%;left:44%;">📍</div>
+                      <div class="app-pin" style="top:44%;left:36%;">📍</div>
+                      <div class="app-pin" style="top:55%;left:28%;">📍</div>
+                      <div class="app-pin" style="top:50%;left:20%;">📍</div>
+                      <div class="app-pin" style="top:68%;left:26%;">📍</div>
+                      <div class="app-pin" style="top:14%;left:26%;">📍</div>
+                      <div class="app-pin" style="top:38%;left:62%;">📍</div>
+                      <div class="app-pin" style="top:46%;left:68%;">📍</div>
+                      <div class="app-pin" style="top:52%;left:72%;">📍</div>
+                      <div class="app-pin" style="top:46%;left:54%;">📍</div>
+                      <div class="app-pin" style="top:22%;left:42%;">📍</div>
+                      <div class="app-pin" style="top:30%;left:34%;">📍</div>
+                      <div class="app-pin" style="top:18%;left:30%;">📍</div>
+                      <div class="app-pin" style="top:34%;left:20%;">📍</div>
+                    </div>
+                    <div class="app-map-label">16 Sites · Tap pin for details</div>
+                    <div class="app-map-note">Interactive map in full app</div>
                   </div>
 
-                  <div class="app-section-title">Nearest Clinics</div>
-
-                  <div class="location-card">
-                    <div class="loc-top">
-                      <h5>COSUP Main Centre</h5>
-                      <span class="dist">1.2 km</span>
-                    </div>
-                    <p>Pretoria CBD · Mon–Fri 8am–4pm</p>
-                    <div class="tags">
-                      <span class="tag">OAT</span>
-                      <span class="tag">NSP</span>
-                      <span class="tag">Counselling</span>
-                    </div>
-                  </div>
-
-                  <div class="location-card">
-                    <div class="loc-top">
-                      <h5>Soshanguve Outreach Point</h5>
-                      <span class="dist">4.8 km</span>
-                    </div>
-                    <p>Soshanguve · Tues &amp; Thurs 9am–2pm</p>
-                    <div class="tags">
-                      <span class="tag">NSP</span>
-                      <span class="tag">Peer Support</span>
-                    </div>
-                  </div>
+                  <div class="app-section-title">All COSUP Sites (16)</div>
 
                   <div class="location-card">
-                    <div class="loc-top">
-                      <h5>Mamelodi Community Clinic</h5>
-                      <span class="dist">7.3 km</span>
-                    </div>
-                    <p>Mamelodi East · Mon, Wed, Fri</p>
-                    <div class="tags">
-                      <span class="tag">OAT</span>
-                      <span class="tag">HIV Testing</span>
-                      <span class="tag">HCV</span>
-                    </div>
+                    <div class="loc-top"><h5>Sediba Hope — Bosman St</h5><span class="dist">Main</span></div>
+                    <p>173 Bosman St, Pretoria · Mon–Fri 08:00–16:00</p>
+                    <div class="tags"><span class="tag">OAT</span><span class="tag">NSP</span><span class="tag">Counselling</span></div>
                   </div>
+                  <div class="location-card">
+                    <div class="loc-top"><h5>Soshanguve Block V</h5><span class="dist">N</span></div>
+                    <p>Elim Tabernacle, Inkanyezi St · Mon–Thur 08:00–16:00</p>
+                    <div class="tags"><span class="tag">NSP</span><span class="tag">Peer Support</span></div>
+                  </div>
+                  <div class="location-card">
+                    <div class="loc-top"><h5>Mamelodi Lusaka</h5><span class="dist">E</span></div>
+                    <p>Cnr Millenyane &amp; Ratshwene · Mon–Fri 08:00–16:00</p>
+                    <div class="tags"><span class="tag">OAT</span><span class="tag">HIV Testing</span></div>
+                  </div>
+                  <div class="location-card">
+                    <div class="loc-top"><h5>Attridgeville Clinic</h5><span class="dist">W</span></div>
+                    <p>1A Mareka Street · Mon–Fri 08:00–16:00</p>
+                    <div class="tags"><span class="tag">NSP</span><span class="tag">HCV</span></div>
+                  </div>
+                  <div class="location-card">
+                    <div class="loc-top"><h5>+ 12 more sites</h5><span class="dist">All</span></div>
+                    <p>Garankuwa · Hammanskraal · Winterveldt · Laudium · and more</p>
+                    <div class="tags"><span class="tag">View All</span></div>
+                  </div>
+
                 </div>
                 <div class="app-bottom-nav">
                   <div class="nav-tab"><div class="t-icon">🏠</div>Home</div>
@@ -399,16 +519,13 @@
               </div>
             </div>
           </div>
-          <div class="proto-label">Find Help — <strong>map + nearest clinics</strong> with services listed</div>
+          <div class="proto-label"><strong>16 sites</strong> on map + clinic listings</div>
         </div>
 
-      </div><!-- end phones-container -->
+      </div>
     </div>
-  </div><!-- end #view-app -->
+  </div>
 
-
-  <!-- JavaScript -->
   <script src="script.js"></script>
-
 </body>
 </html>
